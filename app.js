@@ -22,7 +22,7 @@ app.use(errorMiddleware);
 async function inicializarBanco() {
   const client = new Client({
     connectionString:
-      "postgresql://admin:S5KwfoWeEKs5IittQgbZUDtjsB1z6V75@dpg-d8ntp5beo5us738dh160-a/db_products_w420?ssl=true",
+      "postgresql://admin:S5KwfoWeEKs5IittQgbZUDtjsB1z6V75@dpg-d8ntp5beo5us738dh160-a.ohio-postgres.render.com/db_products_w420?ssl=true",
   });
 
   try {
